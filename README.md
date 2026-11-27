@@ -1,6 +1,6 @@
 # Danyon Huntington
 
-**Game Developer | Unity & C# Programmer | Multiplayer Networking**
+**Game Systems & Network Programmer | Unity & C# | Gameplay Programming | Software Architecture**
 
 Hi, I'm Danyon, a game developer and programmer at [Not-So Classic Games](https://www.notsoclassicgames.com/).
 
@@ -12,32 +12,64 @@ My primary focus is gameplay programming, multiplayer networking, and game syste
 
 ## Featured Projects
 
-A selection of projects I've developed or contributed to throughout my career.
+A selection of notable commercial releases, independent games, and technical contributions that demonstrate my experience in gameplay programming, multiplayer networking, software architecture, and collaborative development.
 
 ### [Cat Warfare](https://store.steampowered.com/app/923370/Cat_Warfare/)
-**Lead Programmer | Not-So Classic Games | 2018–Present**
+**Lead Programmer & Designer | Not-So Classic Games | 2018 - Present**
 
-A multiplayer-focused game and one of my longest-running projects. My work includes gameplay programming, networking, framework architecture, and maintaining and modernizing the game's underlying systems.
+A multiplayer first-person arena shooter developed using Unity and C#, officially released on Steam in 2020.
+
+Responsible for core game architecture, gameplay programming, multiplayer networking, performance optimization, cross-platform development, and post-release support.
+
+Currently modernizing the game's underlying framework to improve maintainability, network replication, scalability, and long-term support.
 
 ### [JunkRats](https://store.steampowered.com/app/1495770)
-**Lead Programmer | Not-So Classic Games | 2025–Present**
+**Lead Programmer & Designer | Not-So Classic Games | 2025 - Present**
 
-An ongoing game development project involving gameplay systems, player mechanics, and technical development.
+An independent game currently in development using Unity and C#.
 
-### [Catto Pew Pew!](https://store.steampowered.com/app/2065330/Catto_Pew_Pew/)
-**Assisting Programmer | Oakley Blade Games | 2022**
+Responsible for technical architecture, core gameplay systems, player mechanics, framework development, and technical direction. Additional responsibilities include game design, narrative development, and original music composition.
 
-Contributed programming support as part of a collaborative development effort.
+### [Catto Pew Pew! VR](https://store.steampowered.com/app/3665520/Catto_Pew_Pew_OG_EDITION/)
+**Game Systems Programmer | Oakley Blade Games LLC | 2023 - 2025**
+
+Contributed to the development of a multiplayer VR game, focusing on core game systems and technical programming support.
+
+Developed player login and authentication systems alongside a modular cosmetic system designed for extensibility and maintainability.
+
+Provided technical support for multiplayer networking, RPC communication, networked physics, raycasting, gameplay mechanics, and dynamic UI scaling.
+
+### [Fish-Networking](https://github.com/FirstGearGames/FishNet)
+**Network Quality Assurance Tester | First Gear Games | 2021**
+
+Contributed to the testing and debugging of Fish-Networking, a multiplayer networking framework for Unity.
+
+Collaborated directly with the framework's creator to conduct large-scale networking stress tests involving 20,000 rigidbodies, evaluating network synchronization and client-side prediction.
+
+Assisted with identifying networking issues, debugging framework functionality, and writing C# code to resolve bugs.
 
 ### [Short Fuse](https://dynamite-stew.itch.io/short-fuse)
 **Lead Programmer / Network Programmer | Dynamite Stew | 2021**
 
-Contributed as a lead programmer with a focus on multiplayer networking and gameplay functionality.
+Responsible for the design, implementation, testing, and debugging of multiplayer networking systems using Unity and C#.
+
+Collaborated within a 15-member development team, providing technical direction and programming support throughout development.
+
+Short Fuse was one of three games published during my time working with Dynamite Stew.
 
 ### [Down The Hole](https://store.steampowered.com/app/1260160/Down_The_Hole/)
 **Lead Programmer | Not-So Classic Games | 2020**
 
-A commercially released game developed as part of Not-So Classic Games, with responsibility for programming and technical implementation.
+A commercially released independent game developed using Unity and C#.
+
+Responsible for gameplay programming, core game systems, technical implementation, performance optimization, and release preparation.
+
+### [Where Is My Parking Spot](https://store.steampowered.com/app/1374400/Where_Is_My_Parking_Spot/)
+**Lead Programmer | Not-So Classic Games | 2020**
+
+A commercially released independent game developed using Unity and C#.
+
+Responsible for gameplay mechanics, core system development, technical implementation, debugging, and ongoing game maintenance.
 
 ## Technical Skills
 
@@ -94,7 +126,7 @@ The listed years represent when I began working on each project or made my contr
 | [FIX THEM BOTS](https://billyman.itch.io/fix-them-bots) | Completed | Music Composer | [BillyMan](https://billyman.itch.io/) | 2020 |
 | [PACE](https://malkystuffs.itch.io/pace) | Completed | Music Composer | [Malky Stuffs](https://malkystuffs.itch.io/) | 2020 |
 | Phoenix Tales | Canceled | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2019 |
-| [Cat Warfare](https://store.steampowered.com/app/923370/Cat_Warfare/) | In Development | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2018 |
+| [Cat Warfare](https://store.steampowered.com/app/923370/Cat_Warfare/) | Released / Active Development | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2018 |
 | Last Stand | Canceled | Lead Programmer | Independent | 2017 |
 | Legends of Dulanth | Canceled | Lead Programmer | Independent | 2017 |
 | [Exitus Demo](https://gamejolt.com/games/Exitus_Demo/140839) | Completed | Lead Programmer | Independent | 2016 |
