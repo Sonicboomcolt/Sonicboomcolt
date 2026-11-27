@@ -74,7 +74,7 @@ The listed years represent when I began working on each project or made my contr
 |---|---|---|---|---|
 | [JunkRats](https://store.steampowered.com/app/1495770) | In Development | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2025 |
 | [Turf War](https://sonicboomcolt.itch.io/turf-war) | Completed | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2025 |
-| Catto Pew Pew! VR | Contribution Completed | Assisting Programmer | [Oakley Blade Games](https://oakleyblade.com/) | 2024 |
+| [Catto Pew Pew! VR](https://store.steampowered.com/app/3665520/Catto_Pew_Pew_OG_EDITION/) | Contribution Completed | Assisting Programmer | [Oakley Blade Games](https://oakleyblade.com/) | 2023 |
 | [Curfiddle](https://sonicboomcolt.itch.io/curfiddle) | Completed | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2022 |
 | [HeadHunter](https://sonicboomcolt.itch.io/headhunter) | Completed | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2022 |
 | [Coffling](https://sonicboomcolt.itch.io/coffling) | Completed | Lead Programmer | [Not-So Classic Games](https://www.notsoclassicgames.com/) | 2022 |
